@@ -1,0 +1,18 @@
+[package]
+name = "ara999"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 999 Central Suprema de Inteligência — hub final da família 9xx: catálogo 900–998 com categorias, busca, portas locais e painel sinóptico de 99 luzes, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara999"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara999"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
